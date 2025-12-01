@@ -1,0 +1,22 @@
+# Copy this file to .env and fill in your Supabase credentials
+
+## Supabase Configuration
+# Replace YOUR-PROJECT-REF and YOUR_DB_PASSWORD from Supabase Dashboard
+SUPABASE_URL=https://YOUR-PROJECT-REF.supabase.co
+SUPABASE_KEY=YOUR-ANON-PUBLIC-KEY
+SUPABASE_SERVICE_KEY=YOUR-SERVICE-ROLE-KEY
+
+## Database Configuration (Supabase Postgres ONLY)
+DATABASE_URL=postgresql://postgres:YOUR_DB_PASSWORD@db.YOUR-PROJECT-REF.supabase.co:5432/postgres?sslmode=require
+
+# For MySQL (uses async driver asyncmy):
+# DATABASE_URL=mysql://user:password@localhost:3306/your_db_name
+
+# Security
+SECRET_KEY=your-super-secret-key-here-generate-a-strong-one
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+## Environment
+ENVIRONMENT=development
+DEBUG=true
